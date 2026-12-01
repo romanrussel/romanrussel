@@ -11,6 +11,10 @@ I'm working toward an Identity and Access Management role, and I'll keep my lab 
 - Remote access and endpoint: Zscaler (ZIA), Pulse Secure VPN, Microsoft Intune, Microsoft Defender, VMware Workspace ONE
 - Infrastructure: Windows Server, Linux, VMware, Hyper-V
 
+### IAM projects (in progress)
+
+- [IAM Automation Toolkit](https://github.com/romanrussel/iam-automation-toolkit): PowerShell scripts for Active Directory onboarding and offboarding, stale-account reports, Entra ID MFA status, endpoint health checks and AWS IAM access key audits, plus a joiner/mover/leaver checklist. I'm testing each one in my home lab.
+
 ### Certifications
 
 - CompTIA Security+
